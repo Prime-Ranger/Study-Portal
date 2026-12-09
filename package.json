@@ -1,0 +1,14 @@
+{
+  "name": "web-gateway",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "mkdir -p public && cp -r node_modules/@titaniumnetwork-dev/ultraviolet/dist/* public/",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@titaniumnetwork-dev/ultraviolet": "^3.2.10",
+    "@tomphttp/bare-server-node": "^2.0.3",
+    "express": "^4.19.2"
+  }
+}
